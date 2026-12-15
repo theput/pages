@@ -1,8 +1,11 @@
 ---
 title: QRP Resources
+by: bill-edited
 ---
 
 # QRP & Homebrew Radio — A Resource Directory
+
+{% include byline.html %}
 
 *A growing, curated directory of QRP (low-power ham radio) and homebrew-electronics resources —
 references, kits, schematics, articles, videos, parts sources, and notes worth keeping. Published
@@ -109,4 +112,4 @@ You're in Scotts Valley, and QRP has real gravity right here:
 
 ---
 
-*Related pages: [Milton the Radio](../milton/) · [Parts inventory](../parts/).*
+*Related pages: [Parts inventory](../parts/).*

@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # Recovered EPROMs
+
+{% include byline.html %}
 
 Firmware read off surplus EPROMs found in a lot of 1970s–80s integrated circuits,
 preserved before the chips degrade any further.

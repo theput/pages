@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # Transistors
+
+{% include byline.html %}
 
 *The discrete transistor collection, sorted into 5 function buckets (RF, small-signal, power, FET, specialty), plus the CA3018 array. Multiples are bagged + labeled; the mixed singles stay loose. Growing over time.*
 

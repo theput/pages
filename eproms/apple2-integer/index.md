@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # Apple II Integer BASIC ROM set
+
+{% include byline.html %}
 
 **3 × Intel D2716 + 1 × AMD AM2716DC — labelled E0, E8, F0, F8 — $E000–$FFFF, 8K**
 

@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # Digital -- Computer & Logic
+
+{% include byline.html %}
 
 *The digital bin: microprocessor/computer chips (6502 family, SRAM/DRAM, EPROMs, peripheral drivers) and general-purpose CMOS/TTL logic (4000-series, 74HC). Programmed / DO-NOT-ERASE ROM sets are kept separately in their own tubes, not here.*
 

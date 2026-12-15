@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # Applesoft BASIC error message table
+
+{% include byline.html %}
 
 Recovered from `mostek_D0.bin`, $D260 onward.
 

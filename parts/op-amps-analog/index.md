@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # Op-Amps & Analog Chips
+
+{% include byline.html %}
 
 *The working op-amp and analog IC collection -- op-amps, comparators, timers, PLLs, OTAs, data converters, voltage regulators, filters, and specialty analog parts. Through-hole chips sit on black foam cut to fit the bin; SMD and tubed parts are bagged inside. Mixed CMOS -- observe ESD care.*
 

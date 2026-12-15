@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # Transformers — characterised units
+
+{% include byline.html %}
 
 *Each unit here has been measured on the Analog Discovery and carries a QR label that resolves to its own page. Uncharacterised transformers stay in the SMALL AUDIO TRANSFORMERS bin without a row.*
 

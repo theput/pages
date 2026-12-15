@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # xformer1000 — 1:1 audio isolation (600 ohm class)
+
+{% include byline.html %}
 
 *Subminiature, YELLOW*
 

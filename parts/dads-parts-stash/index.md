@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # Dad's Parts Stash
+
+{% include byline.html %}
 
 ![Dad's Parts Stash](bin.jpg)
 

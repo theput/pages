@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # Parts inventory
+
+{% include byline.html %}
 
 The full parts list — the single URL every label points to for now. Grouped by
 category; quantities in parentheses. Edit this file, commit, and the page updates.

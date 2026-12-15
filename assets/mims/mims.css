@@ -256,3 +256,6 @@ pre {
   .sheet { box-shadow: none; max-width: none; }
   .nb-nav { display: none; }
 }
+
+/* Authorship byline (see README: Authorship) */
+.byline { font-size: 15px; opacity: .75; margin: -6px 0 18px; font-style: italic; }

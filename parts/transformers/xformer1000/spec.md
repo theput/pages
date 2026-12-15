@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # xformer1000 — 1:1 audio isolation transformer, subminiature, YELLOW
+
+{% include byline.html %}
 
 *Characterised 2026-09-12.*
 

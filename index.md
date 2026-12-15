@@ -1,43 +1,44 @@
-# Published pages
+---
+by: claude
+---
+# AJ6YV's bench
 
-Everything currently published from `pages/`. Each entry links to its live URL
-once GitHub Pages is enabled.
+{% include byline.html %}
 
-## Projects
+Radios built, measured and put on the air, and how I learned to build them.
 
-- **[Milton the Radio](milton/)** — build diary and schematics for the Milton
-  radio project.
-- **[Milling a PCB on a Makera Carvera](carvera-pcb/)** — build diary of the
-  first board designed, milled, and brought up on the Carvera: why we wrote our
-  own CAM tool, why every failure was silent, and why copper clearance has a
-  *ceiling*. Includes [`claudecam.py`](carvera-pcb/claudecam.py) (MIT) and the
-  [`carvera-pcb` skill file](carvera-pcb/carvera-pcb-SKILL.md).
+## Radio projects
+
+- **[tr-20-keyer](lab/tr-20-keyer/)** — a T/R box for transmitter-only rigs.
+
+- **[Universal QRP Transmitter](lab/tx-10-universal-40m/)** — reverse-engineered, 40 m → 20 m.
+
+- **[Little Joe](lab/little-joe/)** — Doug DeMaw's gift rig.
+
+- **[lpf-10-40m](lab/lpf-10-40m/)** — a 40 m low-pass dongle.
+
+- **[RockMite 40m](lab/rockmite-40m/)** — scratch-built on the Carvera.
+
+## Learning
+
+- **[Learning path](learning/)** — the Milton series in order: a discrete audio amplifier stage by stage, a JFET VFO, a mixer, then the builds.
 
 ## Lab notes
 
-- **[Lab notes](lab/)** — build notes and experiment journals as notebook
-  pages: quad paper, hand lettering, figures on the grid. First page:
-  [RockMite 40m — PA + low pass filter](lab/rockmite-40m/pa-lpf). Board pages
-  (what a board label points to): [rockmite-10](lab/rockmite-40m/rockmite-10),
-  [coupon-10](lab/rockmite-40m/coupon-10). Latest: [rockmite-10 bring-up](lab/rockmite-40m/bring-up-10) — the receiver hears.
+- **[Lab notes](lab/)** — every lab page, newest first: quad paper, hand lettering, figures on the grid.
 
-## Inventory
+## Tools
 
-- **[Parts](parts/)** — full parts list (the single URL all labels point to for
-  now).
-- **[Sealed IC blister packs](parts/sealed-blister-packs/)** — the sealed-pack bin, generated from the surplus-IC inventory.
-- **[Op-amps & analog chips](parts/op-amps-analog/)** — the working op-amp/analog IC bin.
-- **[Transistors](parts/transistors/)** — the discrete transistor bin (5 function buckets + CA3018 array).
+- **[Milling a PCB on a Makera Carvera](carvera-pcb/)** — the first board designed, milled and brought up on the Carvera, and why copper clearance has a *ceiling*. Includes [`claudecam.py`](carvera-pcb/claudecam.py) (MIT) and the [`carvera-pcb` skill file](carvera-pcb/carvera-pcb-SKILL.md).
 
-## Preservation
+## Reference
 
-- **[Recovered EPROMs](eproms/)** — firmware read off surplus 1970s–80s EPROMs.
-  Two complete Apple II ROM sets so far: [Integer BASIC](eproms/apple2-integer/)
-  (Woz, with SWEET16 and the Mini-Assembler) and
-  [Applesoft](eproms/apple2-applesoft/) (Microsoft). Includes
-  [how they were read](eproms/method/) and verified.
+- **[Parts](parts/)** — the parts inventory and its bins: [sealed IC blister packs](parts/sealed-blister-packs/), [op-amps & analog](parts/op-amps-analog/), [transistors](parts/transistors/).
+
+- **[Recovered EPROMs](eproms/)** — firmware read off surplus 1970s–80s EPROMs: Apple II [Integer BASIC](eproms/apple2-integer/) and [Applesoft](eproms/apple2-applesoft/), and [how they were read](eproms/method/).
+
+- **[QRP & homebrew directory](qrp/)** — clubs, books, kits, suppliers and channels.
 
 ---
 
-*To add a page: copy `_template/` to a new folder, write its `index.md`, and add
-a line here. See [README.md](README.md) for the full workflow.*
+*Every page carries a byline. "By Bill" pages are mine. "Drafted by Claude" means Claude (Anthropic's AI model) wrote the draft from my notes and measurements; "edited by Bill" or "reviewed by Bill" says what I did with it. Data pages say where they're generated from.*

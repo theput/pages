@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # Milling a PCB on a Makera Carvera
+
+{% include byline.html %}
 
 *How a desktop CNC, a hand-rolled CAM tool, and three deliberately boring boards
 produced a working through-hole amplifier — and the four things that nearly went

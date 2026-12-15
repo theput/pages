@@ -7,6 +7,7 @@ page: 3
 summary: The first RockMite board, 100 × 70 mm single-sided, milled on the Carvera. What it is, how it was laid out, what the label on it points to.
 previous_note: /lab/rockmite-40m/tr-switching.html
 next_note: /lab/rockmite-40m/coupon-10.html
+by: bill-edited
 ---
 
 If you scanned the label on a board to get here: this is board **rockmite-10**, the first one.

@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # Apple II Plus Applesoft ROM set
+
+{% include byline.html %}
 
 **6 × Mostek MK2716T-8, green stickers: D0, D8, E0, E8, F0, F8 — $D000–$FFFF, 12K**
 

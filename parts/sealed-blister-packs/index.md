@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # Sealed IC Blister Packs
+
+{% include byline.html %}
 
 *Unopened vintage retail packs (Radio Shack / Archer / Jim-pak / Dowpak). Kept sealed -- opening one destroys what makes it worth keeping. Open only when a part is actually needed for a build.*
 

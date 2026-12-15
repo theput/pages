@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # Power Adapters / Wall-Warts
+
+{% include byline.html %}
 
 *Working bin of DC (and one AC) plug-pack supplies. Partial quick inventory — grab-and-go.*
 

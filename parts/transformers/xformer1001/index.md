@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # xformer1001 — step-up input transformer (~600:23k line-to-grid, Z ratio 1:39)
+
+{% include byline.html %}
 
 *Larger, BLUE*
 

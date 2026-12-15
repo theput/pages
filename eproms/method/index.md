@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # How to read a forty-year-old EPROM and know you got it right
+
+{% include byline.html %}
 
 The reusable part of this project. Everything here was learned the hard way over
 one long session reading two Apple II ROM sets, and most of it applies to any

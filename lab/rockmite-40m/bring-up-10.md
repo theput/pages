@@ -6,6 +6,7 @@ date: 2026-11-01
 page: 5
 summary: Board one comes alive over a weekend: power, the keyed oscillator and its 950 Hz shift, an audio stage that turns out to be a bandpass, and a receiver that hears the band. With the mistakes left in.
 previous_note: /lab/rockmite-40m/coupon-10.html
+by: bill-edited
 ---
 
 Board **rockmite-10**, stuffed in stages over 31 October and 1 November, each stage measured before the next went on. This page is what the counter, the scope and the headphones said.

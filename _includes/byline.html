@@ -1,0 +1,1 @@
+{% if page.by %}<p class="byline">{% case page.by %}{% when 'bill' %}By Bill Putnam, AJ6YV.{% when 'bill-edited' %}Drafted by Claude from Bill's notes; edited by Bill.{% when 'claude' %}Drafted by Claude from Bill's bench notes and measurements; reviewed by Bill.{% when 'generated' %}Generated{% if page.source %} from {{ page.source }}{% endif %}.{% endcase %}</p>{% endif %}

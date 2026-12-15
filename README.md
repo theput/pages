@@ -1,49 +1,67 @@
 # pages/
 
-A general-purpose, no-extra-cost publishing space for anything in Constellation
-that deserves a visible, shareable web page: hardware schematics and build
-diaries, excerpts from the Putnam biography, writeups, reference docs — anything
-worth a URL. Niimbot label QR codes are one consumer of this space, not the only
-one.
+The public site, served by GitHub Pages from the `theput/pages` repo at https://theput.github.io/pages/ (Jekyll, Cayman theme; `baseurl: /pages`).
 
-## How it works
+## Layout
 
-Each subfolder under `pages/` is one published page, served at:
+- `index.md` — the landing page: Radio projects, Learning, Lab notes, Tools, Reference. Kept short; status lives on the project hubs.
 
+- `lab/` — `lab/index.md` lists every lab page automatically, newest first.
+
+- `lab/<project>/index.md` — a project's hub: what it is, status, a photo or figure, links to its lab pages and related projects.
+
+- `lab/<project>/<page>.md` — lab pages (Mims notebook style), one stage, measurement or idea each.
+
+- `learning/` — the learning path (the Milton series in order) and, later, tutorials and theory-of-operation pieces.
+
+- `carvera-pcb/` — tool page (claudecam, the carvera-pcb skill).
+
+- `parts/`, `eproms/`, `qrp/` — reference.
+
+- `assets/mims/` — the Mims stylesheet, MimsHand font and figure renderer. `_layouts/notebook.html` — the lab-page layout. `_template/` — a blank plain page.
+
+## Lab pages
+
+Front matter:
+
+```yaml
+layout: notebook
+title: PA + low pass filter
+project: RockMite 40m      # pages with a project appear in the lab index
+date: 2026-10-21
+summary: One line for the index and the page description.
+previous_note: /lab/<project>/<page>.html  # optional
+next_note: /lab/<project>/<page>.html      # optional
 ```
-https://<yourdomain>.github.io/pages/<folder-name>
-```
 
-The site is published from this repo via GitHub Pages. Once Pages is enabled and
-a domain is set, every folder here becomes a live URL automatically — no build
-step to think about, no per-page cost.
+Figures: a script per figure in `lab/<project>/figures/src/*.py`, writing its SVG to `figures/`. `python3 assets/mims/render-figures.py` regenerates them all; `push.sh` runs it before committing.
 
-## Publishing workflow
+## Authorship
 
-1. **Start a page.** Copy `_template/` to a new folder named for the page, e.g.
-   `cp -r _template my-new-page`. The folder name becomes the URL slug, so keep
-   it short and lowercase-with-hyphens.
-2. **Write it.** Edit the folder's `index.md`. Keep the page self-contained:
-   the markdown plus any images live together in that one folder.
-3. **Add images/diagrams** directly inside the page's folder (or a subfolder
-   like `schematics/`), and reference them with relative links so they travel
-   with the page.
-4. **List it.** Add a line for the new page to `pages/index.md` so it shows up
-   on the landing page.
-5. **Publish.** Commit and push. GitHub Pages serves the update.
+Every page carries a byline, set with `by:` in its front matter and rendered by `_includes/byline.html` (notebook pages get it from the layout; plain pages put `{% include byline.html %}` under their first heading).
 
-## Conventions
+- `bill` — By Bill Putnam, AJ6YV.
 
-- One subfolder = one published page.
-- Each page is self-contained: markdown plus its own images, nothing reaching
-  into a sibling folder.
-- No fixed category list. Projects, parts, writing, reference — anything can
-  live here. Organize by what the page *is*, not by a rigid taxonomy.
-- Use `_template/` as the starting point for anything new. Folders prefixed with
-  `_` are scaffolding, not published pages.
+- `bill-edited` — Drafted by Claude from Bill's notes; edited by Bill.
 
-## What's here
+- `claude` — Drafted by Claude from Bill's bench notes and measurements; reviewed by Bill.
 
-- `index.md` — the landing page listing everything currently published.
-- `_template/` — blank starter page; copy it when adding anything new.
-- `milton/` — Milton the Radio build diary (first live page).
+- `generated` — Generated from `source:` (data pages).
+
+First person is fine under any byline. Bill reviews every page before he pushes, so there is no "unreviewed" byline. Pages that existed before 2026-12-14 are marked `bill-edited`.
+
+Project hubs also set `hub: true`, which keeps them out of the lab-notes list; `_includes/hub-notes.html` lists a hub's lab pages (matched on `project:`).
+
+## Rules
+
+- **URLs don't move.** Printed board labels carry QR codes to pages such as `lab/rockmite-40m/rockmite-10`; renaming or moving one breaks a label.
+
+- Copyrighted sources (QST articles, SSDRA pages) are cited, not hosted.
+
+- Pages show what exists; what's still to do lives in the vault (`radio/notebook/`), not here.
+
+- Anything pushed here is public. Internal notes (`CLAUDE.md`, `AGENTS.md`) are gitignored.
+
+## Publishing
+
+`./push.sh "message"` renders the figures, commits everything, pulls with rebase and pushes. Live in a minute or two. Bill pushes.

@@ -1,4 +1,9 @@
+---
+by: bill-edited
+---
 # xformer1001 — step-up input transformer, 1 : 6.24, larger, BLUE
+
+{% include byline.html %}
 
 *Characterised 2026-09-12 on the AD3 (WaveForms Impedance Analyzer). From the SMALL AUDIO TRANSFORMERS batch.*
 
