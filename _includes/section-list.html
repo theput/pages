@@ -1,4 +1,0 @@
-{% assign items = site.pages | where: "section", include.section | sort: "status_date" | reverse %}
-<ul>
-{% for p in items %}  <li><strong><a href="{{ p.url | relative_url }}">{{ p.title }}</a></strong>{% if p.status %} · {{ p.status }}{% if p.status_date %}, {{ p.status_date | date: "%-d %b %Y" }}{% endif %}{% endif %}</li>
-{% endfor %}</ul>

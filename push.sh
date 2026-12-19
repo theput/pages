@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# push.sh — commit & push the pages/ public repo (theput/pages → GitHub Pages).
+# push.sh — rebuild, commit & push the public label resolver (theput/pages → GitHub Pages).
 #
 # Usage:
 #   ./push.sh                 # commit everything with a dated default message
@@ -22,8 +22,8 @@ fi
 # Clear stray lock files (Cowork sandbox leftovers) so git doesn't block.
 find .git -name "*.lock" -delete 2>/dev/null || true
 
-# Regenerate Mims-style figures from their scripts so pushed SVGs match.
-python3 assets/mims/render-figures.py || true
+# Rebuild the resolver from the label registries (boards.csv, resolver.json).
+python3 ../engineering/labels/gen_resolver.py
 
 # Stage everything (CLAUDE.md and .DS_Store are gitignored, so they stay out).
 git add -A

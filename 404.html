@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AJ6YV — label</title>
+<style>body{font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:#1c1c1c;background:#f6f4ee;margin:0}
+main{max-width:34em;margin:0 auto;padding:28px 20px 40px}
+h1{font-size:28px;margin:0 0 2px;font-family:ui-monospace,Menlo,Consolas,monospace}
+.sub{font-size:19px;margin:0 0 18px;color:#444}
+dl{margin:22px 0 0;border-top:1px solid #cfcabd;padding-top:14px}
+dt{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#6b6b6b;margin-top:10px}
+dd{margin:0}
+.foot{margin-top:30px;font-size:14px;color:#6b6b6b}
+a{color:#0b4f8a}</style>
+</head>
+<body>
+<main>
+<h1>AJ6YV</h1>
+<p class="sub" id="t">Unknown label</p>
+<p id="m">This address doesn't match a board or a bin label.</p>
+<p><a id="go" hidden>Open the inventory page</a></p>
+</main>
+<script>
+var BASE = "/pages";
+var PRIVATE = "";
+var LEGACY = {"lab/rockmite-40m/rockmite-10": "rockmite-10", "lab/rockmite-40m/coupon-10": "coupon-10"};
+function resolve(pathname) {
+  var p = pathname.replace(/\/index\.html$/, "").replace(/\.html$/, "").replace(/\/+$/, "");
+  var rel = p.indexOf(BASE) === 0 ? p.slice(BASE.length) : p;
+  rel = rel.replace(/^\/+/, "");
+  if (LEGACY[rel]) return {kind: "board", to: BASE + "/b/" + LEGACY[rel] + "/"};
+  var m = rel.match(/^(bin|parts)(?:\/(.+))?$/);
+  if (m) return {kind: "private", to: PRIVATE ? PRIVATE + "/parts/" + (m[2] ? m[2] + "/" : "") : ""};
+  return {kind: "unknown", to: ""};
+}
+if (typeof document !== "undefined") {
+  var r = resolve(location.pathname);
+  if (r.kind === "board") { location.replace(r.to); }
+  else if (r.kind === "private") {
+    document.getElementById("t").textContent = "Private inventory label";
+    document.getElementById("m").textContent = "This label belongs to AJ6YV's parts inventory. It opens only on the owner's network.";
+    if (r.to) { var a = document.getElementById("go"); a.href = r.to; a.hidden = false; location.replace(r.to); }
+  }
+}
+if (typeof module !== "undefined") module.exports = resolve;
+</script>
+</body>
+</html>

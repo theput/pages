@@ -1,7 +1,0 @@
-{% assign notes = site.pages | where: "project", page.project | where_exp: "p", "p.hub != true" | sort: "date" %}
-{% if notes.size > 0 %}
-<h2>Lab pages</h2>
-<ul class="nb-index">
-{% for p in notes %}  <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <span class="when">{{ p.date | date: "%-d %b %Y" }}</span></li>
-{% endfor %}</ul>
-{% endif %}
