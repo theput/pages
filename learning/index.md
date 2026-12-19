@@ -3,10 +3,10 @@ layout: notebook
 title: Learning path
 date: 2026-12-14
 by: claude
-summary: The Milton series in order — how I learned to build these radios.
+summary: The Milton series in order, how Bill learned to build these radios.
 ---
 
-How I learned to build these radios: with Milton, my AI electronics tutor, designing, simulating, building and measuring one stage at a time.
+How Bill learned to build these radios: with Milton, an AI electronics tutor, designing, simulating, building and measuring one stage at a time.
 
 1. **A discrete audio amplifier, stage by stage** (February 2026). Output stage (27 mW, 102×), preamp stage 1 (MPSA18, 29 dB), stage 3 with an emitter follower (2N2222, 28.8 dB), stage 2 (cascade 58.5 dB).
 

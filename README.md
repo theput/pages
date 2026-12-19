@@ -38,19 +38,25 @@ Figures: a script per figure in `lab/<project>/figures/src/*.py`, writing its SV
 
 ## Authorship
 
+The site is the bench record. Claude (Anthropic's AI model) writes it from Bill's bench notes, measurements and photos; Bill checks the facts (Bill, 2026-12-19). It is written in plain third person. Bill's own writing is kept separately and is not part of the record, so first person does not appear on record pages.
+
 Every page carries a byline, set with `by:` in its front matter and rendered by `_includes/byline.html` (notebook pages get it from the layout; plain pages put `{% include byline.html %}` under their first heading).
 
-- `bill` — By Bill Putnam, AJ6YV.
-
-- `bill-edited` — Drafted by Claude from Bill's notes; edited by Bill.
-
-- `claude` — Drafted by Claude from Bill's bench notes and measurements; reviewed by Bill.
+- `claude` — Drafted by Claude from Bill's bench notes and measurements; reviewed by Bill. The byline for record pages.
 
 - `generated` — Generated from `source:` (data pages).
 
-First person is fine under any byline. Bill reviews every page before he pushes, so there is no "unreviewed" byline. Pages that existed before 2026-12-14 are marked `bill-edited`.
+- `bill-edited` — Drafted by Claude from Bill's notes; edited by Bill. Pages from before 2026-12-14, most of them in the first person.
+
+- `bill` — By Bill Putnam, AJ6YV. Not used in the record.
+
+Bill reviews every page before he pushes, so there is no "unreviewed" byline.
 
 Project hubs also set `hub: true`, which keeps them out of the lab-notes list; `_includes/hub-notes.html` lists a hub's lab pages (matched on `project:`).
+
+## Stubs
+
+A page with `published: false` in its front matter is not built into the site. Stubs carry that line and `stub: true`. To publish one: write the page, then delete both lines.
 
 ## Rules
 
@@ -58,7 +64,7 @@ Project hubs also set `hub: true`, which keeps them out of the lab-notes list; `
 
 - Copyrighted sources (QST articles, SSDRA pages) are cited, not hosted.
 
-- Pages show what exists; what's still to do lives in the vault (`radio/notebook/`), not here.
+- Pages show what exists; what's still to do lives in the vault (`radio/bench-record/`), not here.
 
 - Anything pushed here is public. Internal notes (`CLAUDE.md`, `AGENTS.md`) are gitignored.
 

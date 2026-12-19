@@ -9,7 +9,7 @@ published: false
 stub: true
 ---
 
-I had the board and no schematic. This is how the circuit was recovered from it, and how it turned out to be a published design.
+The board existed and its schematic did not. This is how the circuit was recovered from it, and how it turned out to be a published design.
 
 ## The board as found
 

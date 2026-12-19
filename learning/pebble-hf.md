@@ -9,7 +9,7 @@ published: false
 stub: true
 ---
 
-Building a kit is soldering unless I can explain it afterwards. This is the explanation.
+Every rig built here gets a theory-of-operation write-up, so a kit is understood as well as soldered. This is the Pebble's.
 
 ## The whole radio as blocks
 

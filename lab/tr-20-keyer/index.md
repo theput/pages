@@ -8,7 +8,7 @@ by: claude
 summary: A T/R box that pairs a transmitter-only rig with a separate receiver.
 ---
 
-A box that lets me take a transmitter-only rig, or a transmitter module, to the field with a separate receiver. A relay swaps the antenna between TX and RX and grounds the receiver input while I transmit; a 556 sets the hang time.
+A box that pairs a transmitter-only rig, or a transmitter module, with a separate receiver in the field. A relay swaps the antenna between TX and RX and grounds the receiver input during transmit; a 556 sets the hang time.
 
 **Status:** on the air Sunday 6 December 2026 at POTA US-3482, Natural Bridges State Beach. Little Joe keyed through it, four CW contacts on 40 m.
 

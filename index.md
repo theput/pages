@@ -5,7 +5,7 @@ by: claude
 
 {% include byline.html %}
 
-Radios built, measured and put on the air, and how I learned to build them.
+The bench record of Bill Putnam, AJ6YV: radios built, measured and put on the air, the tools made along the way, and how he learned to build them.
 
 ## Radio projects
 
@@ -43,4 +43,4 @@ Radios built, measured and put on the air, and how I learned to build them.
 
 ---
 
-*Every page carries a byline. "By Bill" pages are mine. "Drafted by Claude" means Claude (Anthropic's AI model) wrote the draft from my notes and measurements; "edited by Bill" or "reviewed by Bill" says what I did with it. Data pages say where they're generated from.*
+*This is a record. Claude (Anthropic's AI model) writes it from Bill's bench notes, measurements and photos, and Bill checks the facts. Every page carries a byline: "reviewed by Bill" or "edited by Bill" says what he did with it. Data pages say where they're generated from.*

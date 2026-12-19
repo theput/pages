@@ -8,7 +8,7 @@ by: claude
 summary: An old home-etched transmitter traced, matched to SSDRA, milled and moved to 20 m.
 ---
 
-A two-transistor crystal transmitter on a board I etched myself years ago, lettered WA6OTD. I traced it pad by pad, matched it to Hayward and DeMaw's "A Universal QRP Transmitter" (*Solid State Design for the Radio Amateur*, Fig. 17), milled a copy on the Carvera, and moved it from 40 m to 20 m.
+A two-transistor crystal transmitter on a board Bill etched himself years ago, lettered WA6OTD. It was traced pad by pad, matched to Hayward and DeMaw's "A Universal QRP Transmitter" (*Solid State Design for the Radio Amateur*, Fig. 17), copied onto a milled board on the Carvera, and moved from 40 m to 20 m.
 
 **Status:** the 20 m version is on the air: six contacts at a POTA activation, Saturday 12 December 2026.
 

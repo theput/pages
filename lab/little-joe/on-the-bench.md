@@ -9,7 +9,7 @@ published: false
 stub: true
 ---
 
-I had always understood Little Joe to be a 30 m rig. The output filter said otherwise.
+Little Joe was long understood to be a 30 m rig. Its output filter said otherwise.
 
 ## Reading the output network
 

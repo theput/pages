@@ -8,7 +8,7 @@ summary: One resistor and a printed SMA plate turn the Barb-a-Watt into a harmon
 by: claude
 ---
 
-I wanted to see a transmitter's harmonics on the tinySA without buying a power-rated attenuator. The Barb-a-Watt already holds the power, in its own dummy load, so the easy answer was to take a small sample off its RF line.
+The aim was to see a transmitter's harmonics on the tinySA without buying a power-rated attenuator. The Barb-a-Watt already holds the power, in its own dummy load, so the easy answer was to take a small sample off its RF line.
 {: .margin}
 
 ![The −40 dB tap](figures/tinysa-tap.svg)

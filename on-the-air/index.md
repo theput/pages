@@ -2,13 +2,13 @@
 layout: notebook
 title: "On the air"
 date: 2026-12-12
-summary: "Contacts made with radios I built."
+summary: "Contacts made with radios built at this bench."
 by: claude
 published: false
 stub: true
 ---
 
-Contacts made with radios I built.
+Contacts made with radios built at this bench.
 
 - **9 November 2026** — [RockMite 40m](../lab/rockmite-40m/): three POTA contacts from Natural Bridges, 40 m CW.
 

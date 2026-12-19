@@ -9,7 +9,7 @@ published: false
 stub: true
 ---
 
-Every board I mill is cut from a 100 × 70 mm blank, so one enclosure design can hold any of them: a top, a bottom, and grooves for four side plates.
+Every board milled here is cut from a 100 × 70 mm blank, so one enclosure design can hold any of them: a top, a bottom, and grooves for four side plates.
 
 ## The idea
 
