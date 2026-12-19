@@ -5,6 +5,9 @@ project: Barb-a-Watt
 hub: true
 date: 2026-12-18
 by: claude
+section: tools
+status: in use
+status_date: 2026-12-18
 summary: WB2CBA's QRP power and SWR meter, with a tap added for the tinySA.
 ---
 

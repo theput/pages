@@ -6,6 +6,9 @@ hub: true
 date: 2026-11-20
 summary: "WB2CBA's Pebble HF, built from the Cal QRP Club kit."
 by: claude
+section: projects
+status: on the air
+status_date: 2026-11-20
 published: false
 stub: true
 ---

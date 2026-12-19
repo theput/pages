@@ -6,6 +6,9 @@ hub: true
 date: 2026-10-27
 summary: "A Milton-tuned receiver and a crystal Tuna Tin 2, built to make a first contact."
 by: claude
+section: projects
+status: parked
+status_date: 2026-10-27
 published: false
 stub: true
 ---

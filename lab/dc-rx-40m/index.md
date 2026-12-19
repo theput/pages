@@ -6,6 +6,9 @@ hub: true
 date: 2026-08-15
 summary: "A band-pass filter, a homebrew diode-ring mixer and a milled audio board, into a UA Volt and the computer."
 by: claude
+section: projects
+status: done
+status_date: 2026-08-15
 published: false
 stub: true
 ---

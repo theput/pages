@@ -1,5 +1,10 @@
 ---
 by: bill-edited
+title: Milling a PCB on a Makera Carvera
+summary: The first board designed, milled and brought up on the Carvera, with claudecam and the carvera-pcb skill.
+section: tools
+status: in use
+status_date: 2026-09-26
 ---
 # Milling a PCB on a Makera Carvera
 

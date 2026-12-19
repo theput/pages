@@ -3,6 +3,10 @@ layout: notebook
 title: "Board labels"
 summary: "Every milled board carries its id and a QR code to its page on this site."
 by: claude
+hub: true
+section: tools
+status: in use
+status_date: 2026-10-27
 published: false
 stub: true
 ---

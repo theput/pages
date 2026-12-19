@@ -5,6 +5,9 @@ project: RockMite 40m
 hub: true
 date: 2026-12-14
 by: claude
+section: projects
+status: on the air
+status_date: 2026-11-09
 summary: Dave Benson's RockMite, scratch-built on a milled board.
 ---
 

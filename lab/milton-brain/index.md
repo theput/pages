@@ -6,6 +6,9 @@ hub: true
 date: 2026-08-25
 summary: "An Si5351 and a XIAO RP2040 on a milled board: a bench VFO first, Milton's brain second."
 by: claude
+section: projects
+status: done
+status_date: 2026-08-25
 published: false
 stub: true
 ---

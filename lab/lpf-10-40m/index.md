@@ -5,6 +5,9 @@ project: lpf-10-40m
 hub: true
 date: 2026-12-14
 by: claude
+section: projects
+status: defined
+status_date: 2026-12-06
 summary: An inline BNC low-pass filter for the tr-20's TX port.
 ---
 

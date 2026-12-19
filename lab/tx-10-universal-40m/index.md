@@ -5,6 +5,9 @@ project: Universal QRP Transmitter
 hub: true
 date: 2026-12-14
 by: claude
+section: projects
+status: on the air
+status_date: 2026-12-12
 summary: An old home-etched transmitter traced, matched to SSDRA, milled and moved to 20 m.
 ---
 

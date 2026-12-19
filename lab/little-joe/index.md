@@ -5,6 +5,9 @@ project: Little Joe
 hub: true
 date: 2026-12-14
 by: claude
+section: projects
+status: on the air
+status_date: 2026-12-06
 summary: The Universal QRP Transmitter as published in QST, September 1981.
 ---
 

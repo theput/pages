@@ -3,6 +3,10 @@ layout: notebook
 title: "Command lines for the NanoVNA and tinySA"
 summary: "Two one-file Python tools that turn a sweep into numbers for the log."
 by: claude
+hub: true
+section: tools
+status: in use
+status_date: 2026-11-25
 published: false
 stub: true
 ---

@@ -4,7 +4,7 @@ The public site, served by GitHub Pages from the `theput/pages` repo at https://
 
 ## Layout
 
-- `index.md` — the landing page: Radio projects, Learning, Lab notes, Tools, Reference. Kept short; status lives on the project hubs.
+- `index.md` — the landing page: Projects, Experiments and learning, Tools, Reference. The project and tool lists are generated from the hubs.
 
 - `lab/` — `lab/index.md` lists every lab page automatically, newest first.
 
@@ -53,6 +53,20 @@ Every page carries a byline, set with `by:` in its front matter and rendered by 
 Bill reviews every page before he pushes, so there is no "unreviewed" byline.
 
 Project hubs also set `hub: true`, which keeps them out of the lab-notes list; `_includes/hub-notes.html` lists a hub's lab pages (matched on `project:`).
+
+## Hubs and the landing page
+
+Every project and tool has one hub. A hub's front matter also carries:
+
+```yaml
+section: projects        # projects | tools (learning and ai to come)
+status: on the air       # idea | defined | building | built | on the air | in use | parked | done
+status_date: 2026-12-06
+```
+
+The landing page lists each section with `{% include section-list.html section="projects" %}`, newest status first, so a hub appears there as soon as it is published and nothing is listed by hand.
+
+A hub has the same parts in the same order, and a part with nothing in it is left off: what it is, **Status**, **Key numbers** (measured values with their dates), **Timeline** (dated one-line entries, oldest first), the generated list of its pages, and sources. `lab/tr-20-keyer/` is the worked example.
 
 ## Stubs
 
