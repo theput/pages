@@ -4,7 +4,7 @@ title: rockmite-10 — bring-up, stage by stage
 project: RockMite 40m
 date: 2026-11-01
 page: 5
-summary: Board one comes alive over a weekend: power, the keyed oscillator and its 950 Hz shift, an audio stage that turns out to be a bandpass, and a receiver that hears the band. With the mistakes left in.
+summary: "Board one comes alive over a weekend: power, the keyed oscillator and its 950 Hz shift, an audio stage that turns out to be a bandpass, and a receiver that hears the band. With the mistakes left in."
 previous_note: /lab/rockmite-40m/coupon-10.html
 by: bill-edited
 ---
