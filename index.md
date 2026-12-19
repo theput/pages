@@ -29,6 +29,8 @@ Radios built, measured and put on the air, and how I learned to build them.
 
 ## Tools
 
+- **[Barb-a-Watt](lab/barb-a-watt/)** — the bench QRP power meter, and a −40 dB tap for looking at harmonics on the tinySA.
+
 - **[Milling a PCB on a Makera Carvera](carvera-pcb/)** — the first board designed, milled and brought up on the Carvera, and why copper clearance has a *ceiling*. Includes [`claudecam.py`](carvera-pcb/claudecam.py) (MIT) and the [`carvera-pcb` skill file](carvera-pcb/carvera-pcb-SKILL.md).
 
 ## Reference
